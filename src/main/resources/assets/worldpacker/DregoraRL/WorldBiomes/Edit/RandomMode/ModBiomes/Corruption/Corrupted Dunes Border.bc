@@ -22,7 +22,7 @@ BiomeRarity: 100
 
 BiomeColor: #961015
 
-ReplaceToBiomeName: minecraft:desert
+ReplaceToBiomeName: srparasites:biome_parasite
 
 ####################
 # Isle biomes only #
