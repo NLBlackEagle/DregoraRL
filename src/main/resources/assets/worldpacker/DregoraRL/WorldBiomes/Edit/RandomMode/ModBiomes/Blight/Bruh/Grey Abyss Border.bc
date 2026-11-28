@@ -265,7 +265,6 @@ CustomStructure(SmallFactory3,100.0)
 CustomStructure(SmallFactory4,100.0)
 CustomStructure(UndergroundShelter,100.0)
 CustomStructure(Pump,100.0)
-CustomStructure(abyssal_tower,0.0)
 
 
 #SpecialStructureQueue
