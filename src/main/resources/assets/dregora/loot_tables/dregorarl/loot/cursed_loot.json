@@ -36,11 +36,6 @@
           "type": "loot_table",
           "name": "dregora:loot/cursed_loot",
           "weight": 1
-        },
-        {
-          "type": "loot_table",
-          "name": "dregora:loot/empty_loot",
-          "weight": 50
         }
       ]
     }
